@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banquetes El Toronjil — Cocina de Eventos &amp; Catering en Chilpancingo</title>
+    <meta
+      name="description"
+      content="Banquetes El Toronjil en Chilpancingo, Guerrero: catering de 3 tiempos, pavo horneado, desayunos institucionales con facturación y montaje completo para bodas, XV años y congresos."
+    />
+    <meta name="theme-color" content="#F4F2EC" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%23F4F2EC'/%3E%3Ccircle cx='18' cy='18' r='13' fill='none' stroke='%232E5A3E' stroke-width='1.5'/%3E%3Cpath d='M18 27V11M18 19C14 18 12.5 15 13 12C16 12.5 18 15 18 19ZM18 22C22 21 23.5 18 23 15C20 15.5 18 18 18 22Z' fill='none' stroke='%2319211B' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/layout.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/motion.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio">
+      <div class="container header-inner">
+        <a class="brand-lockup" href="#inicio" aria-label="Banquetes El Toronjil — Inicio">
+          <svg
+            class="brand-emblem"
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.35" />
+            <circle cx="20" cy="20" r="12.5" stroke="#19211B" stroke-width="1" stroke-dasharray="2.5 2.5" />
+            <path
+              d="M20 29V12"
+              stroke="#19211B"
+              stroke-width="1.35"
+              stroke-linecap="round"
+            />
+            <path
+              d="M20 19.5C15.8 18.6 14 15.6 14.5 12.5C17.6 13 19.7 15.6 20 19.5Z"
+              stroke="currentColor"
+              stroke-width="1.35"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M20 23C24.2 22.1 26 19.1 25.5 16C22.4 16.5 20.3 19.1 20 23Z"
+              stroke="currentColor"
+              stroke-width="1.35"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">El Toronjil</span>
+            <span class="brand-sub">Banquetes · Chilpancingo</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a class="nav-link" href="#carta">Carta</a>
+          <a class="nav-link" href="#cotizador">Cotizador</a>
+          <a class="nav-link" href="#oficio">Cocina y oficio</a>
+          <a class="nav-link" href="#agenda">Degustación</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="proposal-trigger"
+            id="header-proposal-btn"
+            aria-controls="proposal-dialog"
+            aria-expanded="false"
+            aria-label="Abrir propuesta de evento, 0 platillos guardados"
+          >
+            <i data-lucide="clipboard-list" width="17" height="17"></i>
+            <span>Propuesta</span>
+            <span class="proposal-badge" id="header-proposal-count" data-empty="true">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-trigger"
+            id="mobile-menu-btn"
+            aria-label="Abrir menú de navegación"
+            aria-controls="mobile-nav-dialog"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" width="20" height="20"></i>
+          </button>
+        </div>
+      </div>
+      <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="contenido-principal">
+      <!-- 1. Asymmetric Editorial Hero -->
+      <section class="hero-section band-linen" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-editorial">
+            <h1 id="hero-heading" data-split-hero>
+              Cocina de banquete con sazón de casa y servicio puntual.
+            </h1>
+
+            <p class="hero-lead">
+              Preparamos banquetes de tres tiempos, pavos horneados a las finas hierbas y desayunos
+              institucionales desde nuestra cocina en Temixco II, Chilpancingo. Planea por número de
+              invitados con precios claros y degustación previa.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-icon-nudge" href="#cotizador">
+                <span>Cotizar mi evento</span>
+                <i data-lucide="arrow-right" width="17" height="17"></i>
+              </a>
+              <a class="btn btn-secondary" href="#carta">Ver carta y precios</a>
+            </div>
+
+            <div class="hero-ledger" aria-label="Datos operativos de Banquetes El Toronjil">
+              <div class="ledger-cell">
+                <span class="ledger-value">20 a 400 pax</span>
+                <span class="ledger-label">Eventos sociales, bodas, XV años y congresos</span>
+              </div>
+              <div class="ledger-cell">
+                <span class="ledger-value">$215 – $445 MXN</span>
+                <span class="ledger-label">Rango transparente por invitado según tiempos</span>
+              </div>
+              <div class="ledger-cell">
+                <span class="ledger-value">Col. Temixco II</span>
+                <span class="ledger-label">Cocina propia en Chilpancingo y facturación CFDI</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-plate-wrap">
+            <div class="hero-plate" data-hero-plate>
+              <img
+                src="./images/hero-mesa.webp"
+                alt="Mesa de banquete de Banquetes El Toronjil con pavo horneado a las finas hierbas, papas cambray, higos y vajilla artesanal sobre lino natural"
+                width="1440"
+                height="1080"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="plate-caption">
+              <span>Mesa de 3 tiempos · Pavo horneado con toronjil fresco y guarniciones de estación</span>
+              <span class="spec-mono">Chilpancingo, Gro.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2. Filterable Catering Menu (#carta) -->
+      <section class="band band-oat" id="carta" aria-labelledby="carta-heading">
+        <div class="container">
+          <div class="section-intro">
+            <div class="section-intro-head">
+              <h2 id="carta-heading">Carta de banquetes y especialidades de horno</h2>
+            </div>
+            <p class="section-intro-copy">
+              Cada platillo indica su precio por invitado, el mínimo de personas y los tiempos de
+              anticipación de cocina. Selecciona las opciones que te interesen para armar tu
+              propuesta o llevarlas directo a degustación.
+            </p>
+          </div>
+
+          <div class="menu-toolbar">
+            <div
+              class="filter-bar"
+              id="menu-filter-bar"
+              role="group"
+              aria-label="Filtrar carta por categoría"
+            ></div>
+            <span class="spec-mono" id="menu-count" aria-live="polite">6 opciones</span>
+          </div>
+
+          <p class="sr-only" id="menu-live" aria-live="polite"></p>
+          <div class="menu-grid" id="menu-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3. Signature Feature #1: Live Banquet Estimator & Table Layout Diagram (#cotizador) -->
+      <section class="band band-linen" id="cotizador" aria-labelledby="cotizador-heading">
+        <div class="container">
+          <div class="section-intro">
+            <div class="section-intro-head">
+              <h2 id="cotizador-heading">Cotizador de banquete en vivo</h2>
+            </div>
+            <p class="section-intro-copy">
+              Ajusta tipo de evento, número de invitados, menú y montaje. Calculamos al instante las
+              mesas de 10 personas, los meseros sugeridos, el descuento por volumen y el apartado del
+              30 % para bloquear tu fecha.
+            </p>
+          </div>
+
+          <div class="builder-layout">
+            <div class="builder-controls">
+              <fieldset class="builder-fieldset">
+                <legend class="builder-legend">
+                  <span class="step-num">01</span>
+                  <span>Tipo de evento</span>
+                </legend>
+                <div class="option-grid-2" id="builder-occasions"></div>
+              </fieldset>
+
+              <fieldset class="builder-fieldset">
+                <legend class="builder-legend">
+                  <span class="step-num">02</span>
+                  <span>Número de invitados</span>
+                </legend>
+                <div class="guests-control-box">
+                  <div class="guests-header-row">
+                    <label class="field-label" for="builder-guests-range">
+                      Cantidad estimada de personas
+                    </label>
+                    <span class="guests-readout" id="builder-guests-readout">120 invitados</span>
+                  </div>
+                  <input
+                    id="builder-guests-range"
+                    class="range-input"
+                    type="range"
+                    min="20"
+                    max="400"
+                    step="5"
+                    value="120"
+                  />
+                  <div class="preset-row" id="builder-guests-presets" aria-label="Accesos rápidos de invitados"></div>
+                </div>
+              </fieldset>
+
+              <fieldset class="builder-fieldset">
+                <legend class="builder-legend">
+                  <span class="step-num">03</span>
+                  <span>Formato de servicio culinario</span>
+                </legend>
+                <div class="option-grid-2" id="builder-formats"></div>
+              </fieldset>
+
+              <fieldset class="builder-fieldset">
+                <legend class="builder-legend">
+                  <span class="step-num">04</span>
+                  <span>Selección de tiempos base</span>
+                </legend>
+                <div class="form-row-2">
+                  <div class="field-group">
+                    <label class="field-label" for="builder-entrada">Primer tiempo / Entrada</label>
+                    <select id="builder-entrada" class="field-select"></select>
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="builder-fuerte">Plato fuerte principal</label>
+                    <select id="builder-fuerte" class="field-select"></select>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="builder-fieldset">
+                <legend class="builder-legend">
+                  <span class="step-num">05</span>
+                  <span>Montaje, personal y zona en Chilpancingo</span>
+                </legend>
+                <div class="option-grid-3" id="builder-services"></div>
+                <div class="field-group" style="margin-top: 0.45rem;">
+                  <label class="field-label" for="builder-zone">Ubicación del salón o domicilio</label>
+                  <select id="builder-zone" class="field-select"></select>
+                </div>
+              </fieldset>
+            </div>
+
+            <aside class="builder-stage-col" aria-label="Resumen técnico y presupuesto en vivo">
+              <div class="spec-sheet-card" aria-live="polite">
+                <div class="spec-sheet-head">
+                  <h3>Ficha de propuesta</h3>
+                  <span class="spec-mono">MXN · IVA opcional</span>
+                </div>
+
+                <div class="table-diagram-stage">
+                  <svg
+                    id="table-diagram-svg"
+                    class="table-diagram-svg"
+                    viewBox="0 0 316 146"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Esquema estimado de mesas de 10 personas según el número de invitados"
+                  ></svg>
+
+                  <div class="diagram-metrics">
+                    <div class="diagram-metric">
+                      <strong id="metric-tables">12 mesas</strong>
+                      <span>De 10 invitados</span>
+                    </div>
+                    <div class="diagram-metric">
+                      <strong id="metric-waiters">8 meseros</strong>
+                      <span>Personal sugerido</span>
+                    </div>
+                    <div class="diagram-metric">
+                      <strong id="metric-per-guest">$466</strong>
+                      <span>Por persona</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="spec-rows">
+                  <div class="spec-row">
+                    <span class="spec-row-label">Evento</span>
+                    <span class="spec-row-val" id="spec-occasion">Boda o XV Años</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-row-label">Formato</span>
+                    <span class="spec-row-val" id="spec-format">Gran Gala 3 Tiempos</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-row-label">Plato fuerte</span>
+                    <span class="spec-row-val" id="spec-menu">Pavo horneado</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-row-label">Servicio</span>
+                    <span class="spec-row-val" id="spec-service">Servicio con meseros y loza</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-row-label">Traslado</span>
+                    <span class="spec-row-val" id="spec-zone">Sin cargo (zona urbana)</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-row-label">Descuento volumen</span>
+                    <span class="spec-row-val" id="spec-discount">−5% aplicado</span>
+                  </div>
+                </div>
+
+                <div class="spec-total-block">
+                  <div class="spec-total-line">
+                    <span class="spec-mono">Total estimado</span>
+                    <span class="spec-total-amount" id="spec-total">$55,920 MXN</span>
+                  </div>
+                  <div class="spec-deposit-line">
+                    <span id="spec-deposit">Apartado 30%: $16,776 MXN</span>
+                  </div>
+                </div>
+
+                <p class="dish-desc" id="spec-occasion-note" style="font-size: 0.84rem;"></p>
+
+                <div class="spec-actions">
+                  <button type="button" class="btn btn-primary" id="btn-quote-to-agenda">
+                    <span>Agendar degustación con esta propuesta</span>
+                    <i data-lucide="calendar" width="16" height="16"></i>
+                  </button>
+                  <a
+                    id="btn-quote-whatsapp"
+                    class="btn btn-secondary"
+                    href="https://wa.me/527471084664"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Enviar cotización por WhatsApp</span>
+                    <i data-lucide="arrow-right" width="16" height="16"></i>
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Dark Laurel Craft & Logistics Band (#oficio) -->
+      <section class="band band-dark" id="oficio" aria-labelledby="oficio-heading">
+        <div class="container">
+          <div class="section-intro">
+            <div class="section-intro-head">
+              <h2 id="oficio-heading">De nuestra cocina en Temixco II hasta el último brindis.</h2>
+            </div>
+            <p class="section-intro-copy">
+              Un buen banquete se resuelve horas antes de que llegue el primer invitado: compras de
+              mercado el mismo día, horneado controlado y servicio coordinado para que cada mesa
+              reciba su platillo a la temperatura exacta.
+            </p>
+          </div>
+
+          <div class="craft-grid">
+            <div class="craft-chapters">
+              <article
+                class="craft-chapter is-active"
+                data-craft-step
+                data-caption="Emplatado en línea caliente · Cocina propia en Col. Temixco II"
+              >
+                <span class="craft-chapter-index">01 · COCINA DE FUEGO LENTO</span>
+                <h3>Sazón tradicional sin improvisaciones</h3>
+                <p>
+                  Cada salsa, pipián y glaseado se prepara desde cero en nuestra cocina. Nuestros
+                  pavos horneados y lomos se marinan con 24 horas de anticipación para llegar
+                  jugosos tanto en cenas de 25 personas como en recepciones de 350 invitados.
+                </p>
+              </article>
+
+              <article
+                class="craft-chapter"
+                data-craft-step
+                data-caption="Montaje previo de salón · Vajilla, cristalería y mantelería planchada"
+              >
+                <span class="craft-chapter-index">02 · MONTAJE Y SERVICIO EN SALÓN</span>
+                <h3>Meseros uniformados y tiempos sincronizados</h3>
+                <p>
+                  Coordinamos la salida de entradas, platos fuertes y café con el itinerario de tu
+                  evento. Nuestro equipo llega con anticipación para revisar cristalería, mantelería
+                  y estaciones térmicas antes de abrir puertas.
+                </p>
+              </article>
+
+              <article
+                class="craft-chapter"
+                data-craft-step
+                data-caption="Atención institucional · Desayunos, coffee breaks y facturación en Chilpancingo"
+              >
+                <span class="craft-chapter-index">03 · EVENTOS INSTITUCIONALES Y CFDI</span>
+                <h3>Puntualidad comprobada para dependencias y empresas</h3>
+                <p>
+                  Atendemos sesiones de trabajo, capacitaciones, inauguraciones y desayunos
+                  ejecutivos en Chilpancingo desde las 08:00 h, con respaldo fiscal, facturación
+                  electrónica y constancia vigente como proveedor registrado en Guerrero.
+                </p>
+              </article>
+            </div>
+
+            <div class="craft-stage-col">
+              <div class="craft-stage-frame">
+                <div class="craft-media is-active" data-craft-media>
+                  <img
+                    src="./images/cocina-servicio.webp"
+                    alt="Manos de cocinero con mandil verde olivo terminando el emplatado de cuatro platos de cerámica con hojas frescas de toronjil"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </div>
+                <div class="craft-media" data-craft-media>
+                  <img
+                    src="./images/montaje-salon.webp"
+                    alt="Salón con mesas largas vestidas con mantelería de lino natural, platos de cerámica, copas y servilletas con ramas de toronjil"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </div>
+                <div class="craft-media" data-craft-media>
+                  <img
+                    src="./images/menu-desayuno.webp"
+                    alt="Estación de desayuno ejecutivo con café de olla en jarra de barro, pan dulce artesanal, fruta de estación y chilaquiles"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+
+              <div class="craft-stage-bar">
+                <div class="craft-progress-track" aria-hidden="true">
+                  <div class="craft-progress-fill" data-craft-progress></div>
+                </div>
+                <div class="craft-stage-meta">
+                  <span data-craft-caption>Emplatado en línea caliente · Cocina propia en Col. Temixco II</span>
+                  <span class="spec-mono" style="color: var(--ink-on-dark-muted);" data-craft-counter>1 / 3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Signature Feature #3: Tasting Appointment Scheduler & Real Local Contact (#agenda) -->
+      <section class="band band-oat" id="agenda" aria-labelledby="agenda-heading">
+        <div class="container">
+          <div class="section-intro">
+            <div class="section-intro-head">
+              <h2 id="agenda-heading">Agenda tu degustación o bloquea fecha</h2>
+            </div>
+            <p class="section-intro-copy">
+              Elige la fecha tentativa de tu evento y programa una cita de 45 minutos en nuestra
+              cocina en Col. Temixco II para definir menú, montaje y presupuesto definitivo.
+            </p>
+          </div>
+
+          <div class="agenda-grid">
+            <div class="agenda-form-col">
+              <form class="agenda-panel" id="agenda-form" novalidate>
+                <div class="form-row-2">
+                  <div class="field-group">
+                    <label class="field-label" for="agenda-name">Tu nombre o dependencia</label>
+                    <input
+                      id="agenda-name"
+                      class="field-input"
+                      type="text"
+                      placeholder="Ej. Familia Ramírez / Secretaría..."
+                      required
+                      autocomplete="name"
+                    />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="agenda-phone">Teléfono o WhatsApp (10 dígitos)</label>
+                    <input
+                      id="agenda-phone"
+                      class="field-input"
+                      type="tel"
+                      placeholder="Ej. 747 108 4664"
+                      required
+                      autocomplete="tel"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field-group">
+                    <label class="field-label" for="agenda-event-date">Fecha tentativa del evento</label>
+                    <input id="agenda-event-date" class="field-input" type="date" required />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="agenda-tasting-date">Día para tu cita o degustación</label>
+                    <input id="agenda-tasting-date" class="field-input" type="date" required />
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Horarios disponibles ese día</span>
+                  <div class="slot-grid" id="agenda-slot-grid" role="group" aria-label="Horarios disponibles"></div>
+                  <span class="spec-mono" id="agenda-slot-hint"></span>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="agenda-notes">Detalles de tu evento o propuesta precargada</label>
+                  <textarea
+                    id="agenda-notes"
+                    class="field-textarea"
+                    placeholder="Indícanos salón, horario aproximado del banquete o si requieres factura CFDI..."
+                  ></textarea>
+                </div>
+
+                <p class="form-error" id="agenda-error" role="alert" hidden></p>
+
+                <div>
+                  <button type="submit" class="btn btn-primary">
+                    <span>Generar comprobante de cita</span>
+                    <i data-lucide="arrow-right" width="16" height="16"></i>
+                  </button>
+                </div>
+
+                <div class="agenda-feedback" id="agenda-feedback" aria-live="polite" hidden></div>
+              </form>
+            </div>
+
+            <aside class="agenda-info-col" aria-label="Información de contacto y ubicación en Chilpancingo">
+              <div class="info-card">
+                <h3>Cocina y atención directa</h3>
+                <div class="info-list">
+                  <div class="info-item">
+                    <span class="info-key">Dirección en Chilpancingo</span>
+                    <span class="info-val">
+                      Calle Moisés Reyes Parra, Mza. 4, Lote 11, Col. Temixco II, C.P. 39089,
+                      Chilpancingo de los Bravo, Guerrero.
+                    </span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-key">Teléfonos y WhatsApp</span>
+                    <span class="info-val tabular">
+                      <a href="tel:+527471084664">747 108 4664</a> ·
+                      <a href="tel:+527474913481">747 491 3481</a>
+                    </span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-key">Correo electrónico</span>
+                    <span class="info-val">
+                      <a href="mailto:dago_beto00@hotmail.com">dago_beto00@hotmail.com</a>
+                    </span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-key">Horario de atención</span>
+                    <span class="info-val tabular">
+                      Lun a Vie: 08:00 – 18:30 h<br />
+                      Sábado: 08:00 – 20:00 h<br />
+                      Domingo: 08:00 – 17:45 h
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <h3>Cómo apartamos tu fecha</h3>
+                <ul class="dish-includes" style="border-top: 0; padding-top: 0;">
+                  <li>Cotización formal por escrito y confirmación de menú.</li>
+                  <li>Bloqueo de fecha con el 30 % de anticipo; liquidación 48 h antes del evento.</li>
+                  <li>Aceptamos efectivo, transferencia y pago con tarjeta; emitimos factura CFDI.</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <span class="brand-name" style="color: var(--ink-on-dark); font-size: 1.55rem;">
+              Banquetes El Toronjil
+            </span>
+            <p style="color: var(--ink-on-dark-muted); font-size: 0.93rem;">
+              Cocina de eventos, pavos horneados y catering institucional en Chilpancingo de los
+              Bravo, Guerrero. Sazón honesta y logística puntual para celebraciones y dependencias.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <span class="footer-heading">Secciones</span>
+            <a class="footer-link" href="#carta">Carta y precios</a>
+            <a class="footer-link" href="#cotizador">Cotizador en vivo</a>
+            <a class="footer-link" href="#oficio">Cocina y oficio</a>
+            <a class="footer-link" href="#agenda">Agendar degustación</a>
+          </div>
+
+          <div class="footer-col footer-col-narrow">
+            <span class="footer-heading">Contacto directo</span>
+            <a class="footer-link tabular" href="tel:+527471084664">
+              <i data-lucide="phone" width="14" height="14" style="display:inline; vertical-align:-2px; margin-right:6px;"></i>
+              747 108 4664 / 747 491 3481
+            </a>
+            <a class="footer-link" href="mailto:dago_beto00@hotmail.com">
+              <i data-lucide="mail" width="14" height="14" style="display:inline; vertical-align:-2px; margin-right:6px;"></i>
+              dago_beto00@hotmail.com
+            </a>
+            <span class="footer-link" style="color: var(--ink-on-dark-muted);">
+              <i data-lucide="map-pin" width="14" height="14" style="display:inline; vertical-align:-2px; margin-right:6px;"></i>
+              Col. Temixco II · Chilpancingo, Gro.
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Banquetes El Toronjil · Chilpancingo de los Bravo, Guerrero.</span>
+          <span class="spec-mono" style="color: var(--ink-on-dark-muted);">
+            Propuesta de sitio web demostrativo
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessible Mobile Navigation Drawer -->
+    <div
+      class="drawer-backdrop"
+      id="mobile-nav-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="mobile-nav-title"
+      aria-hidden="true"
+      data-open="false"
+    >
+      <div class="drawer-panel">
+        <div class="drawer-head">
+          <h3 id="mobile-nav-title">Banquetes El Toronjil</h3>
+          <button
+            type="button"
+            class="drawer-close"
+            id="mobile-nav-close"
+            aria-label="Cerrar menú"
+          >
+            <i data-lucide="x" width="18" height="18"></i>
+          </button>
+        </div>
+        <div class="drawer-body">
+          <nav class="mobile-nav-list" aria-label="Navegación móvil">
+            <a class="mobile-nav-link" href="#carta">
+              <span>Carta</span>
+              <span class="spec-mono">01</span>
+            </a>
+            <a class="mobile-nav-link" href="#cotizador">
+              <span>Cotizador</span>
+              <span class="spec-mono">02</span>
+            </a>
+            <a class="mobile-nav-link" href="#oficio">
+              <span>Cocina y oficio</span>
+              <span class="spec-mono">03</span>
+            </a>
+            <a class="mobile-nav-link" href="#agenda">
+              <span>Degustación</span>
+              <span class="spec-mono">04</span>
+            </a>
+          </nav>
+
+          <div class="info-card" style="margin-top: auto;">
+            <span class="info-key">Atención en Chilpancingo</span>
+            <span class="info-val">Col. Temixco II · Tel. 747 108 4664</span>
+            <span class="spec-mono">Lun–Vie 08:00–18:30 · Sáb 08:00–20:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Accessible Proposal Drawer -->
+    <div
+      class="drawer-backdrop"
+      id="proposal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="proposal-dialog-title"
+      aria-hidden="true"
+      data-open="false"
+    >
+      <div class="drawer-panel">
+        <div class="drawer-head">
+          <h3 id="proposal-dialog-title">Tu propuesta de evento</h3>
+          <button
+            type="button"
+            class="drawer-close"
+            id="proposal-close"
+            aria-label="Cerrar propuesta"
+          >
+            <i data-lucide="x" width="18" height="18"></i>
+          </button>
+        </div>
+        <div class="drawer-body" id="proposal-body"></div>
+        <div class="drawer-foot">
+          <button type="button" class="btn btn-primary" id="proposal-agenda-btn">
+            <span>Llevar a agenda de degustación</span>
+            <i data-lucide="calendar" width="16" height="16"></i>
+          </button>
+          <a
+            id="proposal-wa-link"
+            class="btn btn-secondary"
+            href="https://wa.me/527471084664"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Enviar por WhatsApp</span>
+            <i data-lucide="arrow-right" width="16" height="16"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
